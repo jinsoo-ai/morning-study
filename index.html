@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>모닝스터디 · 매일 아침 어휘 3개, 영어 3문장</title>
+  <meta name="description" content="매일 아침 7시 · 품격 있는 한국어 어휘 3개와 미국 영어 3문장. 링크 하나로 홈 화면에 설치해 매일 복습하세요.">
+  <meta name="theme-color" content="#163d35">
+  <meta name="color-scheme" content="light">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+
+  <!-- iOS / 모바일 웹앱 -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="모닝스터디">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="application-name" content="모닝스터디">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Open Graph / 카카오톡·SNS 공유 미리보기 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="모닝스터디">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="모닝스터디">
+  <meta property="og:description" content="매일 아침 7시 · 품격 있는 한국어 어휘 3개와 미국 영어 3문장. 링크 하나로 홈 화면에 설치해 매일 복습하세요.">
+  <meta property="og:url" content="https://jinsoo-ai.github.io/morning-study/">
+  <meta property="og:image" content="https://jinsoo-ai.github.io/morning-study/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="모닝스터디 — 매일 아침 7시 어휘 3개와 영어 3문장">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="모닝스터디">
+  <meta name="twitter:description" content="매일 아침 7시 · 품격 있는 한국어 어휘 3개와 미국 영어 3문장. 링크 하나로 홈 화면에 설치해 매일 복습하세요.">
+  <meta name="twitter:image" content="https://jinsoo-ai.github.io/morning-study/og-image.png">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#detailCard">학습 내용으로 건너뛰기</a>
+
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="brand-icon" src="icons/icon-192.png" width="52" height="52" alt="모닝스터디 앱 아이콘">
+        <div class="brand-text">
+          <p class="eyebrow">DAILY LEARNING · 매일 아침 7시</p>
+          <h1 class="app-title">모닝스터디</h1>
+          <p class="app-subtitle">품격 있는 한국어 어휘 3개 · 실생활 미국 영어 3문장</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="installBtn" class="btn btn-header btn-header-primary" type="button" aria-haspopup="dialog" aria-controls="installModal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>
+          <span id="installBtnLabel">앱 설치</span>
+        </button>
+        <button id="shareBtn" class="btn btn-header" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/><path d="M6 12v6.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V12"/></svg>
+          <span>공유</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- 달력 카드 -->
+    <section class="card calendar-card" aria-labelledby="calendarTitle">
+      <div class="cal-head">
+        <button id="prevMonth" class="btn btn-outline cal-nav-btn" type="button" aria-label="이전 달">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m14.5 18-6-6 6-6"/></svg>
+        </button>
+        <h2 id="calendarTitle" class="cal-title" aria-live="polite">2026년 12월</h2>
+        <button id="nextMonth" class="btn btn-outline cal-nav-btn" type="button" aria-label="다음 달">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9.5 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="cal-weekdays" aria-hidden="true">
+        <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+      </div>
+      <div id="calendarGrid" class="cal-grid" role="group" aria-label="학습 달력">
+        <span class="cal-day is-plain" aria-hidden="true"><span class="day-num">1</span></span>
+      </div>
+
+      <p class="cal-hint"><span class="hint-dot" aria-hidden="true"></span>초록색 날짜를 선택하여 학습 내용을 복습하세요.</p>
+
+      <div class="cal-actions">
+        <button id="recentBtn" class="btn btn-outline" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M16 3.5v3.5M8 3.5v3.5M3.5 10h17"/><path d="m9 14.5 2 2 4-4"/></svg>
+          <span>최근 학습</span>
+        </button>
+        <button id="icsBtn" class="btn btn-outline" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3.5H7.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8z"/><path d="M14 3.5V8h4.5"/><path d="M12 11v6.5"/><path d="m9.5 15 2.5 2.5 2.5-2.5"/></svg>
+          <span>달력 파일 저장 (.ics)</span>
+        </button>
+      </div>
+
+      <p id="calSummary" class="cal-summary">정기 학습 2일 · 어휘 6개 · 영어 6문장</p>
+    </section>
+
+    <!-- 학습 상세 카드 -->
+    <section class="card detail-card" id="detailCard" aria-live="polite" aria-label="학습 내용">
+      <div class="detail-loading">
+        <span class="spinner" aria-hidden="true"></span>
+        <p>학습을 불러오는 중…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>모닝스터디 · 매일 아침 7시 · 링크 하나로 설치해 매일 복습하세요</p>
+  </footer>
+
+  <!-- 앱 설치 안내 모달 -->
+  <div id="installModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="닫기" data-close-modal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11"/></svg>
+      </button>
+
+      <div class="modal-head">
+        <img class="modal-app-icon" src="icons/icon-192.png" width="54" height="54" alt="">
+        <div>
+          <p class="modal-eyebrow">홈 화면에 추가</p>
+          <h2 id="modalTitle" class="modal-title">모닝스터디 앱 설치</h2>
+        </div>
+      </div>
+
+      <div id="inappNotice" class="notice notice-warn" role="note" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.5 3.5 19.5h17z"/><path d="M12 10v4.2"/><path d="M12 17.2v.1"/></svg>
+        <p>카카오톡 등 인앱 브라우저에서는 앱 설치가 되지 않아요. 오른쪽 아래 메뉴(<span class="inline-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="5.5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="18.5" r="1.6"/></svg></span>)에서 <strong>다른 브라우저로 열기</strong>를 눌러 주세요.</p>
+      </div>
+
+      <div id="installPromptWrap" class="install-prompt-wrap" hidden>
+        <button id="installNowBtn" class="btn btn-primary btn-block" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>
+          <span>지금 바로 설치</span>
+        </button>
+      </div>
+
+      <p class="modal-lead">아래 방법으로 홈 화면에 추가하면 앱처럼 전체 화면으로 열리고, 인터넷이 없어도 저장된 학습을 볼 수 있어요.</p>
+
+      <div class="platform-tabs" role="tablist" aria-label="기기별 설치 방법">
+        <button id="tabAndroid" class="platform-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="androidSteps" data-platform="android">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.8 18.5h2.4"/></svg>
+          <span>Android</span>
+        </button>
+        <button id="tabIos" class="platform-tab" type="button" role="tab" aria-selected="false" aria-controls="iosSteps" data-platform="ios" tabindex="-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/><path d="M6 12v6.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V12"/></svg>
+          <span>iPhone · iPad</span>
+        </button>
+      </div>
+
+      <section id="androidSteps" class="steps-panel" role="tabpanel" aria-labelledby="tabAndroid">
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <p>Chrome 오른쪽 위 <strong>메뉴</strong>(<span class="inline-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="5.5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="18.5" r="1.6"/></svg></span>)를 누르세요.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <p><strong>홈 화면에 추가</strong> 또는 <strong>앱 설치</strong>를 선택하세요.<span class="inline-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg></span></p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <p>화면 안내에서 <strong>추가</strong>를 누르면 홈 화면에 모닝스터디가 설치됩니다.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="iosSteps" class="steps-panel" role="tabpanel" aria-labelledby="tabIos" hidden>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <p>Safari 하단의 <strong>공유 버튼</strong>(<span class="inline-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/><path d="M6 12v6.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V12"/></svg></span>)을 누르세요.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <p>목록을 내려 <strong>홈 화면에 추가</strong>를 선택하세요.<span class="inline-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg></span></p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <p>오른쪽 위 <strong>추가</strong>를 누르면 홈 화면에 모닝스터디가 설치됩니다.</p>
+          </li>
+        </ol>
+      </section>
+
+      <div class="modal-actions">
+        <button id="copyLinkBtn" class="btn btn-outline" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.2 13.8a4.4 4.4 0 0 0 6.2 0l2.4-2.4a4.4 4.4 0 0 0-6.2-6.2L11.4 6.4"/><path d="M13.8 10.2a4.4 4.4 0 0 0-6.2 0L5.2 12.6a4.4 4.4 0 0 0 6.2 6.2l1.2-1.2"/></svg>
+          <span>링크 복사</span>
+        </button>
+        <button id="modalShareBtn" class="btn btn-primary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/><path d="M6 12v6.5a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5V12"/></svg>
+          <span>공유하기</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

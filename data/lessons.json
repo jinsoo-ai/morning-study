@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "모닝스터디",
+    "startDate": "2026-12-27",
+    "scheduleLabel": "매일 아침 7시",
+    "updatedAt": "2026-12-28T08:46:15+09:00"
+  },
+  "lessons": [
+    {
+      "date": "2026-12-26",
+      "isPreview": true,
+      "tag": "미리보기",
+      "topic": "일상 인사",
+      "vocab": [
+        {
+          "word": "통찰",
+          "hanja": "洞察",
+          "hanjaBreak": "洞 밝을 통 · 察 살필 찰",
+          "meaning": "본질을 밝게 살핌. 사물이나 상황의 본질을 깊이 꿰뚫어 봄.",
+          "example": "그의 이야기를 통해 인간관계에 대한 새로운 통찰을 얻었다."
+        },
+        {
+          "word": "혜량",
+          "hanja": "惠諒",
+          "hanjaBreak": "惠 은혜 혜 · 諒 믿을 량",
+          "meaning": "은혜로운 마음으로 상대의 사정이나 형편을 너그럽게 헤아림.",
+          "example": "부득이한 사정이 있었으니 너그럽게 혜량해 주시기 바랍니다."
+        },
+        {
+          "word": "함의",
+          "hanja": "含意",
+          "hanjaBreak": "含 머금을 함 · 意 뜻 의",
+          "meaning": "말이나 글 안에 직접 드러나지 않게 담겨 있는 의미.",
+          "example": "그가 남긴 짧은 문장에는 깊은 함의가 담겨 있었다."
+        }
+      ],
+      "english": [
+        {
+          "en": "How's it going?",
+          "pron": "하우즈 잇 고잉?",
+          "ko": "어떻게 지내요?"
+        },
+        {
+          "en": "I'm doing pretty well.",
+          "pron": "아임 두잉 프리디 웰.",
+          "ko": "꽤 잘 지내고 있어요."
+        },
+        {
+          "en": "Sounds good to me.",
+          "pron": "사운즈 굿 터 미.",
+          "ko": "저는 좋아요. (제안에 동의할 때)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "isPreview": false,
+      "tag": "초급",
+      "topic": "아침 인사",
+      "vocab": [
+        {
+          "word": "숙고",
+          "hanja": "熟考",
+          "hanjaBreak": "熟 익을 숙 · 考 상고할 고",
+          "meaning": "생각을 충분히 익힘. 깊이 생각하고 신중하게 판단함.",
+          "example": "중요한 결정인 만큼 충분히 숙고할 필요가 있다."
+        },
+        {
+          "word": "성찰",
+          "hanja": "省察",
+          "hanjaBreak": "省 살필 성 · 察 살필 찰",
+          "meaning": "자신의 내면과 행동을 자세히 살핌. 자신의 생각이나 행동을 깊이 돌아봄.",
+          "example": "실패를 성찰의 기회로 삼았다."
+        },
+        {
+          "word": "견지",
+          "hanja": "堅持",
+          "hanjaBreak": "堅 굳을 견 · 持 가질 지",
+          "meaning": "굳게 지님. 자신의 입장이나 신념을 굳게 지킴.",
+          "example": "어려움 속에서도 자신의 원칙을 견지했다."
+        }
+      ],
+      "english": [
+        {
+          "en": "Did you sleep well?",
+          "pron": "디쥬 슬립 웰?",
+          "ko": "잘 잤어요?"
+        },
+        {
+          "en": "I slept pretty well.",
+          "pron": "아이 슬렙트 프리디 웰.",
+          "ko": "꽤 잘 잤어요."
+        },
+        {
+          "en": "I’m getting ready to head out.",
+          "pron": "아임 게딩 레디 터 헤드 아웃.",
+          "ko": "나갈 준비를 하고 있어요."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "isPreview": false,
+      "tag": "초급",
+      "topic": "카페 주문하기",
+      "vocab": [
+        {
+          "word": "고찰",
+          "hanja": "考察",
+          "hanjaBreak": "考 상고할 고 · 察 살필 찰",
+          "meaning": "깊이 생각하고 세밀하게 살펴 연구함.",
+          "example": "문제의 본질에 대한 깊은 고찰이 필요합니다."
+        },
+        {
+          "word": "함축",
+          "hanja": "含蓄",
+          "hanjaBreak": "含 머금을 함 · 蓄 쌓을 축",
+          "meaning": "여러 의미를 속에 담아 간직함.",
+          "example": "그의 짧은 편지에는 오랜 세월의 그리움이 함축되어 있었다."
+        },
+        {
+          "word": "기탄",
+          "hanja": "忌憚",
+          "hanjaBreak": "忌 꺼릴 기 · 憚 꺼릴 탄",
+          "meaning": "어렵거나 불편하게 여겨 말이나 행동을 꺼리는 것.",
+          "example": "회의에서는 기탄없이 의견을 말씀해 주세요."
+        }
+      ],
+      "english": [
+        {
+          "en": "Can I get a latte?",
+          "pron": "캔 아이 게러 라테?",
+          "ko": "라테 한 잔 주세요."
+        },
+        {
+          "en": "For here, please.",
+          "pron": "퍼 히어, 플리즈.",
+          "ko": "매장에서 마실게요."
+        },
+        {
+          "en": "That's all, thanks.",
+          "pron": "댓츠 올, 땡크스.",
+          "ko": "이상입니다. 감사합니다."
+        }
+      ]
+    }
+  ]
+}
