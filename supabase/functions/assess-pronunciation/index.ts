@@ -246,8 +246,8 @@ Deno.serve(async (req: Request): Promise<Response> => {
     return jsonResponse({ ok: false, fallback: true, reason: 'method_not_allowed' }, 405, origin);
   }
 
-  const azureKey = Deno.env.get('AZURE_SPEECH_KEY') || '';
-  const azureRegion = Deno.env.get('AZURE_SPEECH_REGION') || '';
+  const azureKey = (Deno.env.get('AZURE_SPEECH_KEY') || Deno.env.get('Azure_speech_key') || '').trim();
+  const azureRegion = (Deno.env.get('AZURE_SPEECH_REGION') || Deno.env.get('Azure_speech_region') || '').trim().toLowerCase();
   if (!azureKey || !azureRegion) {
     return fallbackResponse('server_not_configured', 500, origin);
   }
