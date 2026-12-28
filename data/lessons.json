@@ -420,9 +420,9 @@
           "role": "me",
           "speaker": "나",
           "en": "No receipt's fine, have a good one!",
-          "pron": "노 리시츠 파인, 해버 구더원!",
+          "pron": "노 리시츠 파인, 해버 굿원!",
           "ko": "영수증은 괜찮아요, 좋은 하루 보내세요!",
-          "tip": "receipt's는 p를 발음하지 않고 '리시츠'로 내요. have a는 '해버', good one은 d가 뒤 모음으로 넘어가 '구더원'처럼 들려요.",
+          "tip": "receipt's는 p를 발음하지 않고 '리시츠'로 내요. have a는 '해버', good one은 d를 약하게 끊어 '굿원'처럼 들려요.",
           "textbook": "I do not need a receipt. Have a nice day!",
           "realUsNote": "No receipt's fine은 '영수증은 괜찮아요'라는 짧은 거절이고, Have a good one!은 계산대를 떠날 때 가장 흔한 작별 인사예요."
         }
