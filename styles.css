@@ -356,6 +356,7 @@ a:focus-visible {
   display: block;
   font-size: 14.5px;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .cal-day.is-plain {
   cursor: default;
@@ -366,8 +367,8 @@ a:focus-visible {
   color: var(--deep);
   font-weight: 700;
   cursor: pointer;
-  padding-right: 14px;
-  padding-left: 14px;
+  padding-right: 2px;
+  padding-left: 2px;
 }
 .cal-day.has-lesson:hover {
   box-shadow: 0 4px 12px rgba(22, 61, 53, 0.16);

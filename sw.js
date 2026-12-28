@@ -1,11 +1,11 @@
 /* ============================================================
    모닝스터디 Service Worker
-   - 앱 셸 프리캐시 (CACHE_NAME = morning-study-v1)
+   - 앱 셸 프리캐시 (CACHE_NAME = morning-study-v2)
    - index.html / data/lessons.json / 내비게이션 요청: network-first
        → 매일 새 학습이 올라와도 즉시 최신 반영, 오프라인 시 캐시 fallback
    - 아이콘 / CSS / JS 등 정적 자원: stale-while-revalidate
    ============================================================ */
-const CACHE_NAME = 'morning-study-v1';
+const CACHE_NAME = 'morning-study-v2';
 
 const PRECACHE_URLS = [
   './',
