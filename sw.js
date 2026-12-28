@@ -10,7 +10,7 @@ const CACHE_NAME = 'morning-study-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',
-  './styles.css',
+  './styles.css?v=2',
   './app.js',
   './data/lessons.json',
   './manifest.webmanifest',
