@@ -13,6 +13,6 @@
    };
    ============================================================ */
 window.MORNING_STUDY_CONFIG = {
-  pronunciationApiUrl: '',
-  anonKey: ''
+  pronunciationApiUrl: 'https://rettmzrijjietdugtjmf.supabase.co/functions/v1/assess-pronunciation',
+  anonKey: 'sb_publishable_n5ut68CDrErDFgV-VaWGEA_3JWt_81V'
 };

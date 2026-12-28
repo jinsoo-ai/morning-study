@@ -6,13 +6,13 @@
    - 아이콘 / CSS / JS 등 정적 자원: stale-while-revalidate
    - 외부 POST(Azure 정밀 채점 API) 및 다른 출처 요청: 가로채지 않고 그대로 통과
    ============================================================ */
-const CACHE_NAME = 'morning-study-v3';
+const CACHE_NAME = 'morning-study-v4';
 
 const PRECACHE_URLS = [
   './',
   './index.html',
   './styles.css?v=3',
-  './config.js?v=3',
+  './config.js?v=4',
   './app.js?v=3',
   './data/lessons.json',
   './manifest.webmanifest',
