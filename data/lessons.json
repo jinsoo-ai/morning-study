@@ -3,7 +3,7 @@
     "title": "모닝스터디",
     "startDate": "2026-12-27",
     "scheduleLabel": "매일 아침 7시",
-    "updatedAt": "2026-12-28T08:46:15+09:00"
+    "updatedAt": "2026-12-28T13:05:00+09:00"
   },
   "lessons": [
     {
@@ -49,6 +49,65 @@
           "en": "Sounds good to me.",
           "pron": "사운즈 굿 터 미.",
           "ko": "저는 좋아요. (제안에 동의할 때)"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Hey, how's it going?",
+          "pron": "헤이, 하우즈 잇 고잉?",
+          "ko": "어떻게 지내?",
+          "tip": "how's it은 '하우즈 잇', it going은 '잇 고잉'처럼 한 호흡에 가볍게 붙여요.",
+          "realUsNote": "만날 때 How are you?보다 훨씬 흔한 캐주얼 인사예요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Not too bad, how about you?",
+          "pron": "낫 투 배드, 하우 어바웃 츄?",
+          "ko": "나쁘지 않아, 너는?",
+          "tip": "Not too는 t를 두 번 또박또박 내지 않고 '낫투'로, about you는 '어바웃츄'로 이어요.",
+          "textbook": "I'm fine, thank you. And you?",
+          "realUsNote": "미국 스몰토크에서는 I'm fine보다 Not too bad가 훨씬 흔하고, how about you?로 바로 되물어요."
+        },
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Can't complain! Got any plans for the weekend?",
+          "pron": "캔트 컴플레인! 가래니 플랜즈 퍼 더 위켄드?",
+          "ko": "불평할 것도 없지! 주말에 계획 있어?",
+          "tip": "Can't의 t는 거의 삼켜 '캐언'처럼 들려요. Got any는 d와 a가 만나 플랩 t로 '가래니'처럼 부드러워져요.",
+          "realUsNote": "Got any...?는 Do you have any...?를 줄인 미국 구어 표현이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Nothing crazy, probably just gonna chill at home.",
+          "pron": "낫씽 크레이지, 프라블리 저스 거너 칠 앳 홈.",
+          "ko": "별거 없어, 아마 그냥 집에서 쉴 거야.",
+          "tip": "probably는 '프랍블리' 또는 '프라블리'로 줄고, going to는 '거너'로 붙어요. chill at home은 '칠 앳 홈'으로 리듬을 살려요.",
+          "textbook": "I have no special plans. I will stay at home and rest.",
+          "realUsNote": "Nothing crazy는 '별거 없어'라는 완곡한 표현이고, chill at home은 '집에서 쉬어'를 가볍게 말해요."
+        },
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Nice, that sounds like the move. I might catch a game with some friends.",
+          "pron": "나이스, 댓 사운즈 라이크 더 무브. 아이 마이트 캐치 어 게임 위드 썸 프렌즈.",
+          "ko": "좋지, 그게 딱이네. 난 친구들이랑 경기나 볼까 해.",
+          "tip": "sounds like는 '사운즈라이크'로 이어요. might catch는 d와 c가 만나 '마이트 캐치'처럼 들려요.",
+          "realUsNote": "that sounds like the move는 '그게 딱 좋겠네'라는 캐주얼한 동의 표현이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Oh, that sounds fun! Have a good one.",
+          "pron": "오, 댓 사운즈 펀! 해브 어 굿 원.",
+          "ko": "오, 재미있겠다! 좋은 시간 보내!",
+          "tip": "Have a는 '해버'처럼 이어지고, good one은 d가 옆 모음으로 넘어가 '구더원'처럼 들려요.",
+          "textbook": "That is very fun. Have a nice day.",
+          "realUsNote": "Have a good one은 작별 인사로 Have a nice day보다 더 캐주얼하게 자주 써요."
         }
       ]
     },
@@ -96,6 +155,65 @@
           "pron": "아임 게딩 레디 터 헤드 아웃.",
           "ko": "나갈 준비를 하고 있어요."
         }
+      ],
+      "dialogue": [
+        {
+          "role": "other",
+          "speaker": "가족",
+          "en": "Morning! Did you sleep okay?",
+          "pron": "모닝! 디쥬 슬립 오케이?",
+          "ko": "좋은 아침! 잠은 괜찮게 잤어?",
+          "tip": "Morning은 Good morning의 앞부분을 뺀 캐주얼 인사예요. Did you는 '디쥬'로 붙어요.",
+          "realUsNote": "가족끼리 아침에 Good morning을 다 말하기보다 Morning! 한마디로 가볍게 인사해요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Yeah, pretty decent. Barely woke up to my alarm, though.",
+          "pron": "예, 프리디 디슨트. 베얼리 워컵 투 마이 얼람, 도.",
+          "ko": "응, 그럭저럭 괜찮았어. 그래도 간신히 알람에 일어났어.",
+          "tip": "pretty decent는 '프리디 디슨트'. woke up은 '워컵'으로 붙여 발음하고, though는 끝에서 '도'처럼 가볍게 내요.",
+          "textbook": "Yes, I slept well. However, I almost missed my alarm.",
+          "realUsNote": "pretty decent는 '그럭저럭 괜찮아'라는 완곡한 표현이고, though를 끝에 붙이면 '그래도'라는 가벼운 반전이 돼요."
+        },
+        {
+          "role": "other",
+          "speaker": "가족",
+          "en": "Same here. You heading out soon?",
+          "pron": "세임 히어. 유 헤딩 아웃 순?",
+          "ko": "나도 그래. 곧 나갈 거야?",
+          "tip": "You heading은 Are you heading의 are를 뺀 구어예요. heading out은 '헤딩 아웃'으로 이어요.",
+          "realUsNote": "You heading out?처럼 be동사를 빼면 훨씬 편한 가족·친구 사이 말투가 돼요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Yup, just grabbing my keys. I'll text you when I'm off!",
+          "pron": "엽, 저스 그래빙 마이 키즈. 아일 텍스 츄 웨나임 오프!",
+          "ko": "응, 이제 열쇠 챙기는 중이야. 퇴근할 때 문자할게!",
+          "tip": "grabbing은 g를 살리고 뒤의 b를 가볍게 눌러 '그래빙'처럼 발음해요. text you는 '텍스츄'로 잇고, when I'm은 '웨나임'으로 붙여요.",
+          "textbook": "Yes, I am about to leave. I will send you a message when I finish work.",
+          "realUsNote": "grab my keys는 '열쇠를 집어 든다'는 뜻이지만 '가볍게 챙긴다'는 감각으로 자주 써요. I'm off는 '일 끝났어·퇴근할게'라는 짧은 구어예요."
+        },
+        {
+          "role": "other",
+          "speaker": "가족",
+          "en": "Sounds good. Don't forget your lunch!",
+          "pron": "사운즈 굿. 돈 퍼겟 유어 런치!",
+          "ko": "좋아. 점심 도시락 잊지 마!",
+          "tip": "Don't forget은 t를 살짝 삼켜 '돈 퍼겟'처럼 이어요. your는 '유어'보다 '여'에 가깝게 짧게 내도 좋아요.",
+          "realUsNote": "점심 챙겨 가라고 할 때 Don't forget your lunch!를 아주 캐주얼하게 말해요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Already got it right here. See you tonight!",
+          "pron": "올레디 가릿 라이트 히어. 씨 유 투나잇!",
+          "ko": "이미 여기 챙겨 뒀어. 오늘 밤에 봐!",
+          "tip": "got it은 '가릿'으로 이어지고, right here는 t가 겹치지 않게 '라이트 히어'로 끊어요.",
+          "textbook": "I have already prepared it. See you in the evening.",
+          "realUsNote": "이미 챙겼다고 할 때 I already got it이 가장 흔한 캐주얼 응답이에요."
+        }
       ]
     },
     {
@@ -141,6 +259,67 @@
           "en": "That's all, thanks.",
           "pron": "댓츠 올, 땡크스.",
           "ko": "이상입니다. 감사합니다."
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "other",
+          "speaker": "바리스타",
+          "en": "Hey, what can I get started for you?",
+          "pron": "헤이, 워캐나이 게스타티드 퍼 유?",
+          "ko": "안녕하세요, 뭐 드릴까요?",
+          "tip": "what can I는 t가 거의 들리지 않고 '워캐나이'처럼 can I가 붙어요. get started는 '게스타티드'처럼 한 덩어리로 들려요.",
+          "textbook": "Hello, what would you like to order?",
+          "realUsNote": "미국 카페 직원은 What can I get started for you? 또는 What can I get you?라고 묻는 경우가 많아요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Could I grab an iced latte with oat milk?",
+          "pron": "쿠드 아이 그랩 언 아이스드 라레 위도트 밀크?",
+          "ko": "오트 밀크 아이스 라테 한 잔 주세요.",
+          "tip": "iced latte의 d+t는 부드러워져 '아이스드 라레'처럼 들리고, with oat는 '위도트'로 이어 발음해요.",
+          "textbook": "I would like one iced latte with oat milk, please.",
+          "realUsNote": "카페에서 grab은 '주문하다'를 가볍게 말하는 표현이에요. Could I grab...?은 공손하면서도 미국인처럼 자연스러워요."
+        },
+        {
+          "role": "other",
+          "speaker": "바리스타",
+          "en": "Sure thing. Anything else for you today?",
+          "pron": "셔어 씽. 애니씽 엘스 퍼 유 투데이?",
+          "ko": "그럼요. 오늘 더 필요한 거 있으세요?",
+          "tip": "Sure thing은 가볍게 '셔어 씽', Anything else는 '애니씽 엘스'로 한 덩어리로 말해요.",
+          "realUsNote": "Sure thing은 Of course보다 부담 없고 친근한 미국식 응답이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "I'm all set, thanks!",
+          "pron": "아임 올 셋, 땡크스!",
+          "ko": "다 됐어요, 감사합니다!",
+          "tip": "all set의 l은 가볍게 넘기고, set과 thanks 사이를 아주 짧게 끊어요. thanks의 th는 혀끝을 윗니에 대고 바람을 내요.",
+          "textbook": "No, thank you. That's all.",
+          "realUsNote": "추가 주문이 없을 때 현지인은 No, thank you보다 I'm all set, thanks!를 훨씬 자주 써요. '다 됐어요'라는 감각이에요."
+        },
+        {
+          "role": "other",
+          "speaker": "바리스타",
+          "en": "For here or to go? And can I get a name for the order?",
+          "pron": "퍼 히어 오어 투 고? 앤 캐나이 게러 네임 퍼 디 오더?",
+          "ko": "매장이에요, 포장이에요? 그리고 주문 이름 알려 주세요.",
+          "tip": "can I는 '캐나이', get a는 '게러'로 붙어요. For here or to go?는 미국 카페의 표준 질문이에요.",
+          "textbook": "Is this for dine-in or takeout? May I have your name?",
+          "realUsNote": "미국 카페에서는 dine-in/takeout보다 for here or to go?가 구어 표준이고, 이름은 Can I get a name?이라고 물어요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "For here, please. It's Jin.",
+          "pron": "퍼 히어, 플리즈. 잇츠 진.",
+          "ko": "매장에서 마실게요. 이름은 진이에요.",
+          "tip": "It's Jin은 ts를 가볍게 이어 '잇츠 진'처럼 발음해요. here의 r은 세게 굴리지 않아요.",
+          "textbook": "I will eat inside. My name is Jin.",
+          "realUsNote": "매장에서 마실 때는 For here, please만으로 충분해요. 이름은 first name 하나만 말하면 돼요."
         }
       ]
     }

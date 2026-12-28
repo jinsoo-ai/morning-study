@@ -1,17 +1,19 @@
 /* ============================================================
    모닝스터디 Service Worker
-   - 앱 셸 프리캐시 (CACHE_NAME = morning-study-v2)
-   - index.html / data/lessons.json / 내비게이션 요청: network-first
-       → 매일 새 학습이 올라와도 즉시 최신 반영, 오프라인 시 캐시 fallback
+   - 앱 셸 프리캐시 (CACHE_NAME = morning-study-v3)
+   - index.html / data/lessons.json / config.js / 내비게이션 요청: network-first
+       → 매일 새 학습·설정 변경도 즉시 최신 반영, 오프라인 시 캐시 fallback
    - 아이콘 / CSS / JS 등 정적 자원: stale-while-revalidate
+   - 외부 POST(Azure 정밀 채점 API) 및 다른 출처 요청: 가로채지 않고 그대로 통과
    ============================================================ */
-const CACHE_NAME = 'morning-study-v2';
+const CACHE_NAME = 'morning-study-v3';
 
 const PRECACHE_URLS = [
   './',
   './index.html',
-  './styles.css?v=2',
-  './app.js',
+  './styles.css?v=3',
+  './config.js?v=3',
+  './app.js?v=3',
   './data/lessons.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
@@ -49,17 +51,18 @@ function isNetworkFirst(request, url) {
     scopePath = '/';
   }
   const rel = url.pathname.startsWith(scopePath) ? url.pathname.slice(scopePath.length) : url.pathname.replace(/^\//, '');
-  return rel === '' || rel === 'index.html' || rel === 'data/lessons.json';
+  return rel === '' || rel === 'index.html' || rel === 'data/lessons.json' || rel === 'config.js';
 }
 
 self.addEventListener('fetch', (event) => {
   const request = event.request;
-  if (request.method !== 'GET') return;
 
+  // POST 등 API 요청과 다른 출처(정밀 채점 서버)는 서비스워커가 캐시하지 않고 바로 네트워크로 보낸다.
+  if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // ---------- network-first: HTML / 학습 데이터 ----------
+  // ---------- network-first: HTML / 학습 데이터 / 설정 ----------
   if (isNetworkFirst(request, url)) {
     event.respondWith(
       fetch(request)
