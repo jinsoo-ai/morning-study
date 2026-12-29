@@ -3,7 +3,7 @@
     "title": "모닝스터디",
     "startDate": "2026-12-27",
     "scheduleLabel": "매일 아침 7시",
-    "updatedAt": "2026-12-29T07:06:32+09:00"
+    "updatedAt": "2026-12-30T06:42:30+09:00"
   },
   "lessons": [
     {
@@ -425,6 +425,111 @@
           "tip": "receipt's는 p를 발음하지 않고 '리시츠'로 내요. have a는 '해버', good one은 d를 약하게 끊어 '굿원'처럼 들려요.",
           "textbook": "I do not need a receipt. Have a nice day!",
           "realUsNote": "No receipt's fine은 '영수증은 괜찮아요'라는 짧은 거절이고, Have a good one!은 계산대를 떠날 때 가장 흔한 작별 인사예요."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "isPreview": false,
+      "tag": "초중급",
+      "topic": "겨울 날씨 스몰토크",
+      "vocab": [
+        {
+          "word": "소회",
+          "hanja": "所懷",
+          "hanjaBreak": "所 바 소 · 懷 품을 회",
+          "meaning": "마음속에 품고 있는 생각이나 느낌.",
+          "example": "한 해를 마무리하며 동료들과 그동안의 소회를 나누었다."
+        },
+        {
+          "word": "조망",
+          "hanja": "眺望",
+          "hanjaBreak": "眺 바라볼 조 · 望 바랄 망",
+          "meaning": "멀리까지 넓게 내다봄. 또는 그런 경치.",
+          "example": "눈이 그친 뒤 옥상에 올라 도시의 조망을 한눈에 담았다."
+        },
+        {
+          "word": "귀추",
+          "hanja": "歸趨",
+          "hanjaBreak": "歸 돌아갈 귀 · 趨 달릴 추",
+          "meaning": "어떤 일이나 사태가 돌아가는 방향이나 결말.",
+          "example": "이번 한파가 언제까지 이어질지 그 귀추가 주목된다."
+        }
+      ],
+      "english": [
+        {
+          "en": "It's freezing out today.",
+          "pron": "잇츠 프리징 아웃 투데이.",
+          "ko": "오늘 진짜 얼어붙을 정도로 추워요."
+        },
+        {
+          "en": "It's supposed to snow tomorrow.",
+          "pron": "잇츠 서포스터 스노우 투마로우.",
+          "ko": "내일 눈이 온대요."
+        },
+        {
+          "en": "Bundle up and stay warm!",
+          "pron": "번들럽 앤 스테이 웜!",
+          "ko": "따뜻하게 껴입고 감기 조심하세요!"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Morning! It's freezing out there today, huh?",
+          "pron": "모닝! 잇츠 프리징 아웃 데어 투데이, 허?",
+          "ko": "좋은 아침! 오늘 밖에 진짜 얼어붙을 정도로 춥네요, 그죠?",
+          "tip": "It's freezing은 '잇츠 프리징'으로 붙여 말하고, out there는 t를 짧게 멈춰 '아웃 데어'처럼 들려요. 문장 끝 huh?는 '허?'로 가볍게 올려요.",
+          "realUsNote": "미국 직장에서 아침에 마주칠 때 날씨로 말을 거는 가장 흔한 방식이에요. huh?를 붙이면 '그렇죠?' 하고 동의를 구하는 가벼운 말투가 돼요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Tell me about it. I could barely feel my fingers on the walk from the station.",
+          "pron": "텔 미 어바웃 잇. 아이 쿠드 베어리 필 마이 핑거즈 온 더 워크 프럼 더 스테이션.",
+          "ko": "정말이지요. 역에서 걸어오는데 손가락 감각이 거의 없어졌어요.",
+          "tip": "Tell me about it은 '텔미 어바웃잇'처럼 한 호흡에 붙여요. could의 l은 거의 들리지 않아 '쿠드'로, feel my는 '필 마이'로 이어요.",
+          "textbook": "I agree. It was so cold that my fingers almost went numb on the way from the station.",
+          "realUsNote": "Tell me about it은 상대 말에 '정말 그렇다'고 강하게 공감할 때 쓰는 미국 구어 표현이에요. '나에게 그것에 대해 말해줘'라는 직역 뜻이 아니에요."
+        },
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Right? And they say it's supposed to snow tomorrow afternoon.",
+          "pron": "라이트? 앤 데이 세이 잇츠 서포스터 스노우 투마로우 애프터눈.",
+          "ko": "그죠? 그런데 내일 오후에 눈이 온대요.",
+          "tip": "they say는 '데이 세이'로 가볍게, supposed to는 '서포스터'로 줄어요. to가 '터'로 약해지고 t 소리가 거의 사라져요. tomorrow afternoon은 '투마로우 애프터눈'으로 한 덩어리로 말해요.",
+          "realUsNote": "They say...는 '사람들이 그러는데 ~한대요'라는 뜻으로 예보 같은 말을 가볍게 전할 때 자주 써요. supposed to는 '~할 예정이다'라는 예정 표현이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Great, just in time for New Year's Eve. I better dig out my boots.",
+          "pron": "그레이트, 저스 인 타임 퍼 뉴 이어즈 이브. 아이 베러 디가웃 마이 부츠.",
+          "ko": "좋네요, 딱 새해 전날에 맞춰서요. 부츠를 꺼내야겠어요.",
+          "tip": "just in time은 t가 겹쳐 '저스 인 타임'처럼 짧게 끊고, for는 '퍼'로 약해져요. better는 '베러'로 t가 부드러운 플랩 t가 되고, dig out은 g가 뒤 모음으로 넘어가 '디가웃'처럼 이어져요.",
+          "textbook": "That is unfortunate. It will snow right before New Year's Eve, so I should take out my boots.",
+          "realUsNote": "just in time for...는 '딱 ~에 맞춰서'라는 뜻이고, I better...는 I had better를 줄여 '~하는 게 낫겠어요'라는 구어 표현이에요. dig out은 '파내다'에서 '묻혀 있던 걸 꺼내다'라는 뜻으로 쓰여요."
+        },
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Same here. Anyway, how's your year been? Any big plans for the holidays?",
+          "pron": "세임 히어. 애니웨이, 하우즈 유어 이어 빈? 에니 빅 플랜즈 퍼 더 홀리데이즈?",
+          "ko": "저도요. 그나저나 올 한 해 어땠어요? 연휴에 큰 계획 있어요?",
+          "tip": "how's your는 s와 y가 붙어 '하우즈 유어'처럼 이어지고, been은 '빈'으로 짧게 내요. Any big은 '에니 빅', for the는 '퍼 더'로 약하게 발음해요.",
+          "realUsNote": "Same here는 '저도요'라는 짧은 동의 표현이에요. 연말에는 How's your year been?처럼 현재완료로 한 해를 되짚는 안부를 자주 건네요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Not too bad, thanks. I'm just looking forward to a quiet year-end at home.",
+          "pron": "낫 투 배드, 땡크스. 아임 저스 루킹 포워드 투 어 콰이어트 이어엔드 앳 홈.",
+          "ko": "나쁘지 않았어요, 고마워요. 그냥 집에서 조용히 연말 보내는 게 기대돼요.",
+          "tip": "Not too는 '낫 투'로, looking forward to는 '루킹 포워드 투'로 이어 말해요. at home은 t를 또박또박 터뜨리지 않고 짧게 멈춰 '앳 홈'처럼 말해요.",
+          "textbook": "It was fine, thank you. I am looking forward to spending a quiet end of the year at home.",
+          "realUsNote": "Not too bad는 '그럭저럭 괜찮았어요'라는 무난한 답이고, looking forward to는 '~가 기대된다'라는 뜻이에요. year-end는 '연말'을 뜻하는 말이에요."
         }
       ]
     }
