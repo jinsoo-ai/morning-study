@@ -3,7 +3,7 @@
     "title": "모닝스터디",
     "startDate": "2026-12-27",
     "scheduleLabel": "매일 아침 7시",
-    "updatedAt": "2026-12-30T06:42:30+09:00"
+    "updatedAt": "2026-12-31T06:42:37+09:00"
   },
   "lessons": [
     {
@@ -530,6 +530,111 @@
           "tip": "Not too는 '낫 투'로, looking forward to는 '루킹 포워드 투'로 이어 말해요. at home은 t를 또박또박 터뜨리지 않고 짧게 멈춰 '앳 홈'처럼 말해요.",
           "textbook": "It was fine, thank you. I am looking forward to spending a quiet end of the year at home.",
           "realUsNote": "Not too bad는 '그럭저럭 괜찮았어요'라는 무난한 답이고, looking forward to는 '~가 기대된다'라는 뜻이에요. year-end는 '연말'을 뜻하는 말이에요."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "isPreview": false,
+      "tag": "초급",
+      "topic": "연말 인사와 새해 다짐",
+      "vocab": [
+        {
+          "word": "결산",
+          "hanja": "決算",
+          "hanjaBreak": "決 결단할 결 · 算 셈 산",
+          "meaning": "일정한 기간 동안의 수입과 지출을 계산하여 정리함. 또는 그 계산.",
+          "example": "연말이라 회사에서도 한 해의 결산이 한창이다."
+        },
+        {
+          "word": "도약",
+          "hanja": "跳躍",
+          "hanjaBreak": "跳 뛸 도 · 躍 뛸 약",
+          "meaning": "몸을 공중으로 날려 힘차게 뛰어오름. 또는 더 높은 단계로 발전함.",
+          "example": "새해에는 한 단계 더 도약하고 싶다는 목표를 세웠다."
+        },
+        {
+          "word": "기약",
+          "hanja": "期約",
+          "hanjaBreak": "期 기약할 기 · 約 맺을 약",
+          "meaning": "앞으로 어떤 일이 이루어지기를 약속하거나 기대함. 또는 그 약속.",
+          "example": "우리는 새해에 다시 만나기를 기약하고 헤어졌다."
+        }
+      ],
+      "english": [
+        {
+          "en": "Happy New Year's Eve!",
+          "pron": "해피 뉴 이어즈 이브!",
+          "ko": "즐거운 연말 보내세요!"
+        },
+        {
+          "en": "What's your New Year's resolution?",
+          "pron": "왓츠 유어 뉴 이어즈 레졸루션?",
+          "ko": "새해 다짐(목표)이 뭐예요?"
+        },
+        {
+          "en": "Here's to a great new year!",
+          "pron": "히어즈 투 어 그레이트 뉴 이어!",
+          "ko": "멋진 새해를 위하여!"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Almost five! Hard to believe it's already New Year's Eve, huh?",
+          "pron": "올모스트 파이브! 하러 빌리브 잇츠 올레디 뉴 이어즈 이브, 허?",
+          "ko": "거의 5시네요! 벌써 새해 전날이라니 믿기지 않죠, 그죠?",
+          "tip": "Hard to는 d와 t가 부드러운 플랩 t로 바뀌어 '하러'처럼 들려요. it's already는 '잇츠 올레디'로 붙여 말하고, New Year's Eve는 '뉴 이어즈 이브'로 또박또박 끊어요. 끝의 huh?는 '허?'로 가볍게 올려요.",
+          "realUsNote": "12월 31일 퇴근 무렵 미국 직장에서는 Almost five!처럼 남은 시간을 세며 연말 분위기를 띄워요. New Year's Eve는 '새해 전날(12월 31일)'이고, 줄여서 NYE라고도 써요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Don't remind me. I still haven't started on half the resolutions I made last January.",
+          "pron": "돈트 리마인드 미. 아이 스틸 해븐트 스타러드 온 해프 더 레졸루션즈 아이 메이드 래스트 재뉴어리.",
+          "ko": "생각도 하지 마세요. 작년 1월에 세운 다짐 반도 아직 시작도 못 했어요.",
+          "tip": "Don't remind는 t가 뒤의 r과 붙어 거의 들리지 않아요. haven't started on은 '해븐트 스타러드 온'으로, started의 t가 모음 사이에서 플랩 t가 되어 '스타러드'로 들려요. made last는 d가 겹쳐 '메이드 래스트'처럼 한 번만 끊어요.",
+          "textbook": "Please do not remind me. I have not even begun half of the goals I set last January.",
+          "realUsNote": "Don't remind me는 '생각만 해도 아찔하다'는 뜻으로, 하지 못한 일을 놀릴 때 가볍게 받아치는 미국 구어 표현이에요. resolution은 새해 다짐을 뜻해요."
+        },
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "Ha, fair enough. So what's your resolution for next year? Anything big?",
+          "pron": "하, 페어리너프. 소 왓츠 유어 레졸루션 퍼 넥스트 이어? 애니씽 빅?",
+          "ko": "하, 그러게요. 그럼 내년 새해 다짐은 뭐예요? 뭐 큰 거 있어요?",
+          "tip": "fair enough는 r과 e가 이어져 '페어리너프'처럼 한 덩어리로 말해요. what's your는 s와 y가 붙어 '왓츠 유어'처럼 들리고, for는 '퍼'로 약해져요. Anything big은 '애니씽 빅'으로 이어 말해요.",
+          "realUsNote": "Fair enough는 '그럴 만하네요, 이해돼요'라는 가벼운 동의 표현이에요. 연말에 What's your resolution for next year?라고 가볍게 물어보는 게 흔한 스몰토크예요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "I'm gonna try to hit the gym three times a week. Nothing crazy—just something I can actually stick to.",
+          "pron": "아임 거너 트라이 투 힛 더 짐 쓰리 타임즈 어 위크. 낫씽 크레이지—저스 썸씽 아이 캔 액추얼리 스틱 투.",
+          "ko": "일주일에 세 번 헬스장에 가 보려고요. 거창한 건 아니고, 그냥 꾸준히 할 수 있는 걸로요.",
+          "tip": "I'm gonna는 '아임 거너'로 줄여 말해요. try to는 '트라이 투'로 두 단어를 살려 이어 말하고(줄여서 '트라이러'처럼 들리기도 해요), hit the gym은 t가 겹쳐 '힛 더 짐'처럼 짧게 끊어요. stick to는 k가 뒤의 to로 넘어가 '스틱 투'로 들려요.",
+          "textbook": "I will try to go to the gym three times a week. It is not a big goal—just something I can keep doing.",
+          "realUsNote": "미국인들은 resolution을 말할 때 I'm gonna try to...처럼 '해 보려고'라는 부드러운 표현을 자주 써요. stick to는 '~를 꾸준히 지키다'라는 뜻이에요."
+        },
+        {
+          "role": "other",
+          "speaker": "동료",
+          "en": "That's a good one. I'm trying to speak more English at work. Anyway, I should head out—see you next year!",
+          "pron": "댓츠 어 굿 원. 아임 트라잉 투 스픽 모어 잉글리시 앳 워크. 애니웨이, 아이 슈드 헤다웃—씨 유 넥스트 이어!",
+          "ko": "좋은 목표네요. 저는 회사에서 영어를 더 많이 쓰려고 해요. 아무튼 슬슬 나가 봐야겠어요—내년에 봐요!",
+          "tip": "That's a는 '댓츠 어'로 붙여요. trying to는 '트라잉 투'로 이어 말하고, speak more는 k와 m 사이를 살짝 멈춰 '스픽 모어'처럼 들려요. should는 '슈드'로 줄고, head out은 d가 뒤 모음으로 넘어가 '헤다웃'처럼 이어져요.",
+          "realUsNote": "12월 31일에 See you next year!라고 인사하면 '내년에 보자'라는 뜻이지만, 실제로는 1월 1일이 지나면 다시 만나니 농담처럼 웃으며 쓰는 인사예요. I should head out은 '이제 가 봐야겠어요'라는 뜻이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Ha, you too! See you next year. Have a great one!",
+          "pron": "하, 유 투! 씨 유 넥스트 이어. 해버 그레이트 원!",
+          "ko": "하, 그쪽도요! 내년에 봐요. 좋은 연말 보내요!",
+          "tip": "you too는 '유 투'로 짧게 붙여요. See you next year는 '씨 유 넥스트 이어'로 또박또박 끊어 말하고, Have a는 '해버'처럼 이어 발음해요.",
+          "textbook": "Ha, the same to you. I will see you next year. Have a wonderful evening.",
+          "realUsNote": "Have a great one은 '좋은 시간 보내세요'라는 뜻으로, 연말이나 주말 인사 끝에 가볍게 붙이는 미국식 마무리 표현이에요."
         }
       ]
     }
