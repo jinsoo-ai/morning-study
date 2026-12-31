@@ -3,7 +3,7 @@
     "title": "모닝스터디",
     "startDate": "2026-12-27",
     "scheduleLabel": "매일 아침 7시",
-    "updatedAt": "2026-12-31T06:42:37+09:00"
+    "updatedAt": "2027-01-01T06:42:43+09:00"
   },
   "lessons": [
     {
@@ -635,6 +635,111 @@
           "tip": "you too는 '유 투'로 짧게 붙여요. See you next year는 '씨 유 넥스트 이어'로 또박또박 끊어 말하고, Have a는 '해버'처럼 이어 발음해요.",
           "textbook": "Ha, the same to you. I will see you next year. Have a wonderful evening.",
           "realUsNote": "Have a great one은 '좋은 시간 보내세요'라는 뜻으로, 연말이나 주말 인사 끝에 가볍게 붙이는 미국식 마무리 표현이에요."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "isPreview": false,
+      "tag": "초중급",
+      "topic": "식당 주문과 계산하기",
+      "vocab": [
+        {
+          "word": "정진",
+          "hanja": "精進",
+          "hanjaBreak": "精 정할 정 · 進 나아갈 진",
+          "meaning": "힘쓰고 노력하여 나아감.",
+          "example": "새해에는 매일 성경 읽기와 기도에 정진하기로 다짐했다."
+        },
+        {
+          "word": "개진",
+          "hanja": "開陳",
+          "hanjaBreak": "開 열 개 · 陳 늘어놓을 진",
+          "meaning": "주장이나 사실 따위를 밝히기 위하여 의견이나 내용을 드러내어 말하거나 글로 씀.",
+          "example": "회의에서 평소 생각해 두었던 개선 의견을 자유롭게 개진했다."
+        },
+        {
+          "word": "함양",
+          "hanja": "涵養",
+          "hanjaBreak": "涵 젖을 함 · 養 기를 양",
+          "meaning": "능력이나 품성 따위를 길러 쌓거나 갖춤.",
+          "example": "독서는 교양과 정서를 함양하는 데 큰 도움이 된다."
+        }
+      ],
+      "english": [
+        {
+          "en": "Could we get a table for two?",
+          "pron": "쿠드 위 게러 테이블 퍼 투?",
+          "ko": "둘 자리 받을 수 있을까요?"
+        },
+        {
+          "en": "I'll go with the pasta.",
+          "pron": "아일 고 위드 더 파스타.",
+          "ko": "저는 파스타로 할게요."
+        },
+        {
+          "en": "Can we get the check when you have a chance?",
+          "pron": "캔 위 겟 더 첵 웬 유 해버 챈스?",
+          "ko": "여유 되실 때 계산서 좀 받을 수 있을까요?"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "other",
+          "speaker": "서버",
+          "en": "Hi, welcome in! How many in your party?",
+          "pron": "하이, 웰컴 인! 하우 매니 인 유어 파리?",
+          "ko": "안녕하세요, 어서 오세요! 일행이 몇 분이세요?",
+          "tip": "welcome in은 '웰컴 인'으로 붙여 말해요. How many는 t가 약해져 '하우 매니'처럼 들리고, in your는 n과 y가 이어져 '인 유어'처럼 한 덩어리로 나와요. party의 t는 모음 사이에서 부드러운 플랩 t가 되어 '파리'에 가깝게 들려요.",
+          "realUsNote": "미국 식당 입구에서 직원이 가장 먼저 묻는 말이 How many (in your party)?예요. party는 여기서 '모임'이 아니라 '일행'이라는 뜻이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Two, please. Could we get a table by the window?",
+          "pron": "투, 플리즈. 쿠드 위 게러 테이블 바이 더 윈도우?",
+          "ko": "둘이요. 창가 자리로 받을 수 있을까요?",
+          "tip": "Could we는 d가 거의 들리지 않아 '쿠드 위'처럼 부드럽게 말해요. get a는 t가 모음 사이에서 플랩 t가 되어 '게러'처럼 들려요. by the는 '바이 더'로 짧게 이어요.",
+          "textbook": "We are two people. May we have a table near the window?",
+          "realUsNote": "Could we...?는 Can we...?보다 한 단계 정중한 요청이에요. by the window는 '창가 쪽 자리'라는 뜻으로, 식당에서 자리 위치를 부탁할 때 자주 써요."
+        },
+        {
+          "role": "other",
+          "speaker": "서버",
+          "en": "Of course. Right this way. Can I start you off with something to drink?",
+          "pron": "어브 코스. 라이트 디스 웨이. 캔 아이 스타트 유 오프 위드 썸씽 투 드링크?",
+          "ko": "물론이죠. 이쪽으로 오세요. 마실 것부터 여쭐까요?",
+          "tip": "Of course는 v가 거의 들리지 않아 '어브 코스'처럼 들려요. Right this way는 t를 짧게 멈춰 '라이트 디스 웨이'처럼 말하고, something to는 '썸씽 투'로 이어요.",
+          "realUsNote": "Right this way는 '이쪽으로 오세요'라는 안내 표현이에요. Can I start you off with...?는 주문을 받기 전에 음료부터 권하는 미국 식당의 흔한 말이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Just water for both of us, thanks. And I'll go with the pasta. Can we also get the soup to share?",
+          "pron": "저스 워러 퍼 보쓰 어브 어스, 땡크스. 앤 아일 고 위드 더 파스타. 캔 위 올소 겟 더 수프 투 셰어?",
+          "ko": "둘 다 물로 할게요, 고마워요. 그리고 저는 파스타로 할게요. 같이 먹을 수프도 하나 주시겠어요?",
+          "tip": "Just water는 t를 짧게 멈춰 '저스 워러'처럼 들려요. for both of us는 '퍼 보쓰 어브 어스'로 뭉쳐 말하고, go with는 '고 위드'로 이어요. get the는 t를 짧게 멈춰 '겟 더'처럼 들려요.",
+          "textbook": "Water for both of us, please. I would like to order the pasta. Could we also have the soup to share?",
+          "realUsNote": "I'll go with...는 메뉴를 고를 때 '~로 할게요'라는 뜻으로 자연스러운 미국 구어예요. to share는 '같이 나눠 먹을'이라는 뜻이에요."
+        },
+        {
+          "role": "other",
+          "speaker": "서버",
+          "en": "Sounds good. I'll put that in for you. Anything else for now?",
+          "pron": "사운즈 굿. 아일 풋 댓 인 퍼 유. 애니씽 엘스 퍼 나우?",
+          "ko": "좋아요. 바로 주문 넣어 드릴게요. 지금 더 필요한 건 없으세요?",
+          "tip": "Sounds good은 '사운즈 굿'으로 붙여 말해요. put that in은 t를 짧게 멈춰 '풋 댓 인'처럼 들리고, for는 '퍼'로 약해져요. Anything else는 '애니씽 엘스'로 이어요.",
+          "realUsNote": "Sounds good은 주문을 받으며 '알겠습니다'라고 가볍게 응답하는 표현이에요. Anything else for now?는 '지금은 더 필요한 게 없으세요?'라는 뜻이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "That's everything, thanks. Oh, and can we get the check when you have a chance? We're splitting it.",
+          "pron": "댓츠 에브리씽, 땡크스. 오, 앤 캔 위 겟 더 첵 웬 유 해버 챈스? 위어 스플리링 잇.",
+          "ko": "그게 다예요, 고마워요. 아, 그리고 여유 되실 때 계산서 좀 주시겠어요? 나눠 낼게요.",
+          "tip": "That's everything은 '댓츠 에브리씽'으로 붙여 말해요. get the check는 t를 짧게 멈춰 '겟 더 첵'처럼 들려요. when you는 '웬 유'로 이어지고, have a는 '해버'로 줄어요. splitting it은 t가 플랩 t가 되어 '스플리링 잇'처럼 부드럽게 들려요.",
+          "textbook": "That is all, thank you. Could we please have the bill when it is convenient? We would like to pay separately.",
+          "realUsNote": "미국에서는 계산서를 check라고 해요(영국은 bill). Can we get the check when you have a chance?는 직원을 재촉하지 않으면서 계산서를 부탁하는 정중한 말이고, splitting it은 '각자 나눠 내다'라는 뜻이에요."
         }
       ]
     }
