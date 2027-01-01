@@ -3,7 +3,7 @@
     "title": "모닝스터디",
     "startDate": "2026-12-27",
     "scheduleLabel": "매일 아침 7시",
-    "updatedAt": "2027-01-01T06:42:43+09:00"
+    "updatedAt": "2027-01-02T06:43:29+09:00"
   },
   "lessons": [
     {
@@ -740,6 +740,111 @@
           "tip": "That's everything은 '댓츠 에브리씽'으로 붙여 말해요. get the check는 t를 짧게 멈춰 '겟 더 첵'처럼 들려요. when you는 '웬 유'로 이어지고, have a는 '해버'로 줄어요. splitting it은 t가 플랩 t가 되어 '스플리링 잇'처럼 부드럽게 들려요.",
           "textbook": "That is all, thank you. Could we please have the bill when it is convenient? We would like to pay separately.",
           "realUsNote": "미국에서는 계산서를 check라고 해요(영국은 bill). Can we get the check when you have a chance?는 직원을 재촉하지 않으면서 계산서를 부탁하는 정중한 말이고, splitting it은 '각자 나눠 내다'라는 뜻이에요."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "isPreview": false,
+      "tag": "초급",
+      "topic": "친구와 주말 약속 잡기",
+      "vocab": [
+        {
+          "word": "조율",
+          "hanja": "調律",
+          "hanjaBreak": "調 고를 조 · 律 법 률",
+          "meaning": "악기의 음을 표준음에 맞추어 고름. 비유적으로 문제를 어떤 대상에 알맞거나 마땅하도록 조절함.",
+          "example": "주말 약속 시간은 서로의 일정을 확인한 뒤 조율하기로 했다."
+        },
+        {
+          "word": "환기",
+          "hanja": "喚起",
+          "hanjaBreak": "喚 부를 환 · 起 일어날 기",
+          "meaning": "주의나 여론, 생각 따위를 불러일으킴.",
+          "example": "환경 문제의 심각성을 환기하기 위해 동네에서 캠페인을 열었다."
+        },
+        {
+          "word": "타진",
+          "hanja": "打診",
+          "hanjaBreak": "打 칠 타 · 診 볼 진",
+          "meaning": "환자의 신체를 두드려 진찰하는 방법. 또는 남의 마음이나 사정을 미리 살펴봄.",
+          "example": "이번 주말에 시간이 되는지 친구에게 가볍게 타진해 보았다."
+        }
+      ],
+      "english": [
+        {
+          "en": "Are you free this weekend?",
+          "pron": "아 유 프리 디스 위켄드?",
+          "ko": "이번 주말에 시간 있어?"
+        },
+        {
+          "en": "Does Saturday afternoon work for you?",
+          "pron": "더즈 새터데이 애프터눈 워크 퍼 유?",
+          "ko": "토요일 오후는 시간 괜찮아?"
+        },
+        {
+          "en": "Let's play it by ear.",
+          "pron": "렛츠 플레이 잇 바이 이어.",
+          "ko": "그때 상황 봐서 정하자."
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "other",
+          "speaker": "친구",
+          "en": "Hey, are you free this weekend? I was thinking we could grab brunch on Saturday.",
+          "pron": "헤이, 아 유 프리 디스 위켄드? 아이 워즈 씽킹 위 쿠드 그랩 브런치 온 새터데이.",
+          "ko": "야, 이번 주말에 시간 있어? 토요일에 브런치 먹으면 어떨까 싶어서.",
+          "tip": "Are you는 '아 유'로 가볍게 잇고, this weekend는 '디스 위켄드'로 말해요. was thinking은 '워즈 씽킹'으로 붙여 말하고, could는 l이 거의 들리지 않아 '쿠드'처럼 들려요. Saturday는 t가 모음 사이에서 플랩 t가 되어 '새터데이'처럼 부드럽게 나와요.",
+          "realUsNote": "grab brunch는 '브런치를 간단히 먹다'라는 뜻의 편한 제안이에요. I was thinking we could...는 상대에게 부담 없이 가볍게 제안을 꺼낼 때 미국에서 자주 쓰는 틀이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "Sounds good! Does Saturday afternoon work for you? Around one?",
+          "pron": "사운즈 굿! 더즈 새터데이 애프터눈 워크 퍼 유? 어라운드 원?",
+          "ko": "좋아! 토요일 오후는 괜찮아? 한 시쯤 어때?",
+          "tip": "Sounds good은 '사운즈 굿'으로 붙여 말해요. Does Saturday는 '더즈 새터데이'로 이어지고, Saturday의 t는 플랩 t가 되어 '새터데이'처럼 들려요. work for you는 '퍼 유'로 이어 '워크 퍼 유'처럼 들리고, Around one은 '어라운드 원'으로 붙여요.",
+          "textbook": "That sounds good. Would Saturday afternoon be convenient for you? How about around one o'clock?",
+          "realUsNote": "Does ... work for you?는 '~는 시간 괜찮아?'라는 뜻으로 약속 시간을 정할 때 가장 흔히 쓰는 말이에요. Around one?은 '1시쯤?' 하고 시간을 가볍게 제안하는 표현이에요."
+        },
+        {
+          "role": "other",
+          "speaker": "친구",
+          "en": "Saturday afternoon is perfect. One o'clock works for me. Where should we go?",
+          "pron": "새터데이 애프터눈 이즈 퍼펙. 원 어클락 워크스 퍼 미. 웨어 슈드 위 고?",
+          "ko": "토요일 오후 딱 좋아. 한 시 괜찮아. 어디로 갈까?",
+          "tip": "perfect는 문장 끝에서 t를 거의 터뜨리지 않아 '퍼펙'처럼 들려요. o'clock은 '어클락'으로 붙여 말하고, works for me는 '워크스 퍼 미'로 이어요. should we는 d가 거의 들리지 않아 '슈드 위'처럼 들려요.",
+          "realUsNote": "perfect, works for me처럼 짧게 동의를 끊어 말하면 '좋아, 그 시간 괜찮아'라는 뜻이에요. One o'clock works for me.는 시간에 works for me를 붙여 '그 시간도 괜찮아'라고 답하는 흔한 방식이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "There's a new café near the station. Let's play it by ear and decide when we get there.",
+          "pron": "데어즈 어 뉴 카페이 니어 더 스테이션. 렛츠 플레이 잇 바이 이어 앤 디사이드 웬 위 겟 데어.",
+          "ko": "역 근처에 새로 생긴 카페가 있어. 그때 가서 보면서 정하자.",
+          "tip": "There's a는 '데어즈 어'로 이어 말해요. play it은 t를 짧게 멈춰 '플레이 잇'처럼 들리고, by ear는 '바이 이어'로 이어요. when we는 '웬 위'로 붙이고, get there는 t를 짧게 멈춰 '겟 데어'처럼 들려요.",
+          "textbook": "There is a new cafe near the station. Let us decide when we get there.",
+          "realUsNote": "play it by ear는 '그때 상황 봐서 정하자'라는 뜻의 미국 구어예요. 원래 '악보 없이 귀로 듣고 연주하다'라는 뜻에서 나온 표현이에요."
+        },
+        {
+          "role": "other",
+          "speaker": "친구",
+          "en": "Sounds good. Oh, and I might be a little late. I'll text you when I'm heading out.",
+          "pron": "사운즈 굿. 오, 앤 아이 마이트 비 어 리틀 레이트. 아일 텍스트 유 웬 아임 헤딩 아웃.",
+          "ko": "좋아. 아, 나 조금 늦을 수도 있어. 나갈 때 문자할게.",
+          "tip": "might be는 t를 짧게 멈춰 '마이트 비'처럼 들려요. a little은 '어 리틀'로 붙여 말하고, text you는 '텍스트 유'로 또박또박 말해요. when I'm은 '웬 아임'으로 이어지고, heading out은 '헤딩 아웃'으로 붙여요.",
+          "realUsNote": "I'll text you when I'm heading out은 '나갈 때 문자할게'라는 뜻으로, 약속 직전에 연락하겠다고 할 때 정말 자주 쓰는 말이에요."
+        },
+        {
+          "role": "me",
+          "speaker": "나",
+          "en": "No worries. Take your time. I'll see you on Saturday!",
+          "pron": "노 워리즈. 테이크 유어 타임. 아일 씨 유 온 새터데이!",
+          "ko": "괜찮아. 천천히 와. 토요일에 봐!",
+          "tip": "No worries는 '노 워리즈'로 붙여 말해요. Take your time은 '테이크 유어 타임'으로 한 단어씩 또박또박 말하고, see you는 '씨 유'로 이어요. on은 '온'으로 짧게 내요.",
+          "textbook": "That is fine. Please take your time. I will see you on Saturday.",
+          "realUsNote": "No worries는 '괜찮아'라는 뜻의 편한 응답이에요. Take your time은 '천천히 해'라는 뜻으로, 상대가 늦을 수 있다고 할 때 부담을 줄여 주려고 자주 써요."
         }
       ]
     }
